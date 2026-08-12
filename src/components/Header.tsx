@@ -40,7 +40,7 @@ export const Header: React.FC<HeaderProps> = ({
     { id: "cases" as SliceTab, label: "5. 六大案例", icon: Layers },
     { id: "code_engine" as SliceTab, label: "6. 代码引擎", icon: Code2 },
     { id: "ai_engine" as SliceTab, label: "7. AI 诊断引擎", icon: Sparkles },
-    { id: "knowledge_guide" as SliceTab, label: "9. 知识导引", icon: GraduationCap },
+    { id: "knowledge_guide" as SliceTab, label: "8. 知识导引", icon: GraduationCap },
   ];
 
   return (

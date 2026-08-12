@@ -238,7 +238,7 @@ export const KnowledgeGuideView: React.FC<KnowledgeGuideViewProps> = ({
         <div className="relative z-10 max-w-4xl space-y-4">
           <div className="flex items-center space-x-2 text-indigo-400 font-mono text-xs font-bold uppercase tracking-wider">
             <GraduationCap className="w-4 h-4 text-indigo-400" />
-            <span>INTEGER PROGRAMMING KNOWLEDGE GUIDE · 9. 知识导引</span>
+            <span>INTEGER PROGRAMMING KNOWLEDGE GUIDE · 8. 知识导引</span>
           </div>
 
           <h1 className="text-2xl sm:text-3xl font-black text-white tracking-tight">

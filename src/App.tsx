@@ -662,7 +662,7 @@ print("LP Objective:", -res.fun if ${isMax} else res.fun)
         {/* Tab 7: AI 诊断与大模型引擎 (AI Engine) */}
         {activeTab === "ai_engine" && <AiEngineView model={model} />}
 
-        {/* Tab 9: 知识导引 (Knowledge Guide) */}
+        {/* Tab 8: 知识导引 (Knowledge Guide) */}
         {activeTab === "knowledge_guide" && (
           <KnowledgeGuideView onNavigateTab={(tab) => setActiveTab(tab)} />
         )}
