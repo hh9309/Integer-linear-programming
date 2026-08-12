@@ -1,0 +1,6 @@
+{
+  "name": "Integer Programming Lab",
+  "description": "整数规划与组合优化实验室：包含松弛理论、交互沙盒、分枝定界动态搜索树、节点剖析、0-1隐枚举、经典案例库、代码引擎与AI诊断。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
