@@ -182,12 +182,12 @@ model.obj = pyo.Objective(
 ${model.constraints
   .map(
     (c) =>
-      `model.${c.id} = pyo.Constraint(expr=${c.terms.map((t) => `${t.coef} * model.${t.varId}`).join(" + ")} ${c.relation} ${c.rhs})`
+      `model.${c.id} = pyo.Constraint(expr=${c.terms.map((t) => `${t.coef} * model.${t.varId}`).join(" + ")} ${c.relation === "=" ? "==" : c.relation} ${c.rhs})`
   )
   .join("\n")}
 
 # Solver Invocation
-solver = pyo.SolverFactory('cbc') # or 'glpk', 'gurobi'
+solver = pyo.SolverFactory('cbc') # or 'glpk', 'highs', 'gurobi'
 results = solver.solve(model)
 print("Objective Value Z =", pyo.value(model.obj))
 `;
